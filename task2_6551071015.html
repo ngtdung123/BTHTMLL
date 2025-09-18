@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 20px;
+        }
+        header {
+            grid-column: 1 / -1;
+            display: flex;
+            align-items: center;
+            background-color: #1a4e8e;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .logo {
+            width: 80px;
+            height: 80px;
+            background-color: #fff;
+            border-radius: 50%;
+            margin-right: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #1a4e8e;
+        }
+        h1 {
+            font-size: 2rem;
+        }
+        nav {
+            grid-column: 1 / -1;
+            background-color: #2d68b2;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        nav ul {
+            display: flex;
+            list-style-type: none;
+            padding: 0;
+        }
+        nav li {
+            padding: 15px 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        nav li:hover {
+            background-color: #1a4e8e;
+        }
+        main {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        section {
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #1a4e8e;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #1a4e8e;
+            margin-bottom: 15px;
+        }
+        .news-item, .announcement {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #eee;
+        }
+        .date {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        aside {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            grid-column: 1 / -1;
+            text-align: center;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #1a4e8e;
+            color: white;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Logo</div>
+            <h1>University Name</h1>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="#">Home page</a></li>
+                <li><a href="#">Presentation</a></li>
+                <li><a href="#">Studies</a></li>
+                <li><a href="#">Staff</a></li>
+            </ul>
+        </nav>
+        
+        <main>
+            <section>
+                <h2>News</h2>
+                <div class="news-item">
+                    <h3>News 1</h3>
+                    <p class="date">September 18, 2025</p>
+                    <p>Description of the first news item. This is an important update from the university.</p>
+                </div>
+                <div class="news-item">
+                    <h3>News 2</h3>
+                    <p class="date">September 17, 2025</p>
+                    <p>Description of the second news item. Another important announcement for students and staff.</p>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Announcements</h2>
+                <div class="announcement">
+                    <h3>Open course 1</h3>
+                    <p>Description of the first open course available to students.</p>
+                </div>
+                <div class="announcement">
+                    <h3>Open course 2</h3>
+                    <p>Description of the second open course available to students.</p>
+                </div>
+            </section>
+        </main>
+        
+        <aside>
+            <h2>Contact</h2>
+            <p>Email: info@university.com</p>
+            <p>Phone: (123) 456-7890</p>
+            <p>Address: 123 University Ave, City, Country</p>
+        </aside>
+        
+        <footer>
+            <p>&copy; University, 2011</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Registration Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f2f5;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .container {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+            padding: 25px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #444;
+        }
+        
+        input[type="text"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #4a90e2;
+        }
+        
+        .radio-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .interests-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+        
+        .interest-option {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+        
+        .submit-btn {
+            background-color: #4a90e2;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+        }
+        
+        .submit-btn:hover {
+            background-color: #3a80d2;
+        }
+        
+        .method-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        
+        .method-btn {
+            padding: 5px 10px;
+            background-color: #f0f2f5;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        
+        .method-btn.active {
+            background-color: #4a90e2;
+            color: white;
+            border-color: #4a90e2;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #777;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 480px) {
+            .interests-group {
+                grid-template-columns: 1fr;
+            }
+            
+            .radio-group {
+                flex-direction: column;
+                gap: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Registration Form</h1>
+        
+        <form id="registrationForm" method="post">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Age Group</label>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="age1" name="age" value="under18" required>
+                        <label for="age1">Under 18</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="age2" name="age" value="19-35">
+                        <label for="age2">19-35</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="age3" name="age" value="36-48">
+                        <label for="age3">36-48</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="age4" name="age" value="over49">
+                        <label for="age4">Over 49</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="profession">Profession</label>
+                <input type="text" id="profession" name="profession" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="country">Country</label>
+                <select id="country" name="country" required>
+                    <option value="">Select your country</option>
+                    <option value="VN">Viet Nam</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Interests</label>
+                <div class="interests-group">
+                    <div class="interest-option">
+                        <input type="checkbox" id="tech" name="interests" value="technology">
+                        <label for="tech">Technology</label>
+                    </div>
+                    <div class="interest-option">
+                        <input type="checkbox" id="sports" name="interests" value="sports">
+                        <label for="sports">Sports</label>
+                    </div>
+                    <div class="interest-option">
+                        <input type="checkbox" id="music" name="interests" value="music">
+                        <label for="music">Music</label>
+                    </div>
+                    <div class="interest-option">
+                        <input type="checkbox" id="travel" name="interests" value="travel">
+                        <label for="travel">Travel</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="discovery">How did you find our site?</label>
+                <textarea id="discovery" name="discovery" required></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+        
+        <div class="method-toggle">
+            <span>Form Method:</span>
+            <button class="method-btn active" onclick="changeMethod('post')">POST</button>
+            <button class="method-btn" onclick="changeMethod('get')">GET</button>
+        </div>
+        
+        <div class="footer">
+            <p>© 2023 Registration Form</p>
+        </div>
+    </div>
+
+    <script>
+        function changeMethod(method) {
+            document.getElementById('registrationForm').method = method;
+            
+            // Update active button state
+            document.querySelectorAll('.method-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            document.querySelector(`.method-btn[onclick="changeMethod('${method}')"]`).classList.add('active');
+        }
+        
+        // Form validation
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            let isValid = true;
+            
+            // Check required fields
+            const requiredFields = this.querySelectorAll('input[required], select[required], textarea[required]');
+            requiredFields.forEach(field => {
+                if (!field.value) {
+                    isValid = false;
+                    field.style.borderColor = 'red';
+                } else {
+                    field.style.borderColor = '#ddd';
+                }
+            });
+            
+            // Check if at least one radio button is selected
+            const ageSelected = document.querySelector('input[name="age"]:checked');
+            if (!ageSelected) {
+                isValid = false;
+                document.querySelector('.radio-group').style.outline = '2px solid red';
+            } else {
+                document.querySelector('.radio-group').style.outline = 'none';
+            }
+            
+            if (!isValid) {
+                e.preventDefault();
+                alert('Please fill in all required fields.');
+            }
+        });
+    </script>
+</body>
+</html>

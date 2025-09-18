@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog About My Life</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            display: flex;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #ffcc00;
+            padding: 10px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        /* Sidebar (Menu and Last Posts) */
+        .sidebar, .sidebar-right {
+            width: 200px;
+            background-color: #fff;
+            padding: 15px;
+            margin-right: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar-right {
+            margin-right: 0;
+        }
+
+        .sidebar h2, .sidebar-right h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .sidebar ul, .sidebar-right ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .sidebar ul li, .sidebar-right ul li {
+            margin: 10px 0;
+        }
+
+        .sidebar ul li a, .sidebar-right ul li a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        .sidebar ul li a:hover, .sidebar-right ul li a:hover {
+            color: #ffcc00;
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .posts {
+            margin-top: 20px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            background-color: #ffcc00;
+            padding: 10px;
+        }
+
+        footer a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        footer a:hover {
+            color: #ff9900;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar (Menu) -->
+        <div class="sidebar">
+            <h2>Menu</h2>
+            <ul>
+                <li><a href="#">Today</a></li>
+                <li><a href="#">Yesterday</a></li>
+                <li><a href="#">Last week</a></li>
+                <li><a href="#">Archives</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <header>
+                <h1>My Blog About My Life</h1>
+            </header>
+            
+            <!-- Blog Posts -->
+            <div class="posts">
+                <h2>Meeting with supervisor</h2>
+                <p><strong>14 Dec 2013:</strong> Today I went to the university by bus. I had a meet with my PhD supervisor.</p>
+                <h2>New car!!!</h2>
+                <p><strong>12 Dec 2013:</strong> Today I bought my new car. It's a Honda Accord and it’s really nice. I met some friends at a pub.</p>
+                <h2>Visit my parents</h2>
+                <p><strong>10 Dec 2013:</strong> I visited my parents and had a nice dinner together.</p>
+            </div>
+        </div>
+
+        <!-- Sidebar (Last Posts) -->
+        <div class="sidebar-right">
+            <h2>Last posts</h2>
+            <ul>
+                <li><a href="#">Meeting with supervisor</a></li>
+                <li><a href="#">New car!!!</a></li>
+                <li><a href="#">Visit my parents</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>Contact me: <a href="mailto:email@example.com">email@example.com</a></p>
+    </footer>
+</body>
+</html>
